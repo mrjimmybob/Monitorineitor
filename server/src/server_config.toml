@@ -1,0 +1,14 @@
+# server_config.toml (optional - will use env vars/defaults if missing)
+[database]
+host = "192.168.1.226"
+port = "5432"
+user = "valperserver"
+password = "w0D1t1m3!"
+name = "monitorineitor"
+
+[server]
+port = "8080"
+api_key = "t3s-mon-Bx9nMyG8dmy7cflwNLhyAgaa3D3a0eLS"
+
+[timeout]
+default_expire_seconds = 180

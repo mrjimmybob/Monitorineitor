@@ -1,0 +1,32 @@
+[agent]
+company_id = "homelab"
+api_endpoint = "http://192.168.1.226:8080/api/status"
+api_key = "t3s-mon-Bx9nMyG8dmy7cflwNLhyAgaa3D3a0eLS"
+poll_interval = 30
+expire_timeout = 180                                  # Optional: defaults to poll_interval * 3
+
+[[resources]]
+name = "XCP-ng Homelab"
+type = "ping"
+target = "192.168.1.222"
+
+[[resources]]
+name = "HLSW01 SQLServer"
+type = "ping"
+target = "192.168.1.225"
+
+[[resources]]
+name = "HLSL01 DHCP Server"
+type = "ping"
+target = "192.168.1.226"
+
+[[resources]]
+name = "Web Application"
+type = "http"
+target = "http://192.168.1.20:8080"
+timeout = 10
+
+[[resources]]
+name = "Database"
+type = "tcp"
+target = "192.168.1.30:5432"
